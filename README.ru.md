@@ -55,6 +55,10 @@
 
 **[⬇️ Скачать PriceScope.exe (Windows, 437 МБ)](https://github.com/aleksenglab/PriceScope/releases/download/v1.0.0/PriceScope.exe)** — один файл, установка не требуется. Все релизы: https://github.com/aleksenglab/PriceScope/releases
 
+## Ключевые слова
+
+парсинг сайтов, мониторинг цен, анализ конкурентов, сравнение цен, сбор товаров, парсинг магазинов, отчёты Excel, автоматизация мониторинга, вебскрапинг, каталоги товаров
+
 ## О программе и лицензии
 
 PriceScope разработан **AleksEngLab**: https://github.com/aleksenglab

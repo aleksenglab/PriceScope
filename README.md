@@ -55,6 +55,10 @@ Limitations: heavily bot-protected sites (DataDome/Akamai class) cannot be crawl
 
 **[⬇️ Download PriceScope.exe (Windows, 437 MB)](https://github.com/aleksenglab/PriceScope/releases/download/v1.0.0/PriceScope.exe)** — a single file, no installation required. All releases: https://github.com/aleksenglab/PriceScope/releases
 
+## Keywords
+
+web scraping, price monitoring, competitor price analysis, store comparison, product monitoring, online store parser, catalog scraping, Excel reports, automated price tracking, e-commerce analytics
+
 ## About and license
 
 PriceScope is developed by **AleksEngLab**: https://github.com/aleksenglab
