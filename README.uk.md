@@ -53,7 +53,7 @@
 
 ## Завантажити
 
-Готовий exe — у розділі **Releases** цього репозиторію (`PriceScope.exe`, один файл, встановлення не потрібне).
+**[⬇️ Завантажити PriceScope.exe (Windows, 437 МБ)](https://github.com/aleksenglab/PriceScope/releases/download/v1.0.0/PriceScope.exe)** — один файл, встановлення не потрібне. Усі релізи: https://github.com/aleksenglab/PriceScope/releases
 
 ## Про програму та ліцензію
 

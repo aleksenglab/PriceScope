@@ -53,7 +53,7 @@ Limitations: heavily bot-protected sites (DataDome/Akamai class) cannot be crawl
 
 ## Download
 
-The ready-to-run exe is in the **Releases** section of this repository (`PriceScope.exe`, a single file, no installation required).
+**[⬇️ Download PriceScope.exe (Windows, 437 MB)](https://github.com/aleksenglab/PriceScope/releases/download/v1.0.0/PriceScope.exe)** — a single file, no installation required. All releases: https://github.com/aleksenglab/PriceScope/releases
 
 ## About and license
 
