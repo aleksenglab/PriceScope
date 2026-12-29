@@ -1,0 +1,16 @@
+# Executable is published as a GitHub Release asset, not committed to the repo
+*.exe
+
+# Local runtime data (never publish)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+backups/
+.browser_profile/
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

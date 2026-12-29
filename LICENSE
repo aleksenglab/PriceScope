@@ -1,0 +1,11 @@
+Copyright (c) 2026 AleksEngLab. All rights reserved.
+
+PriceScope is distributed as a compiled executable for demonstration and
+evaluation purposes. The source code is proprietary and is not included in
+this repository or in the distributed executable.
+
+Third-party components are used under their own licenses
+(for example: PySide6/Qt — LGPL-3.0, pypdf — BSD-3-Clause,
+Patchright and Playwright — Apache-2.0, trafilatura — Apache-2.0,
+httpx — BSD-3-Clause, curl_cffi — MIT). Their license notices are retained
+in the distribution.
